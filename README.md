@@ -4,6 +4,13 @@ Este projeto demonstra o uso do **padrão de projeto Iterator** em Java, aplicad
 
 ## 📌 Estrutura
 
+
+  ***DIAGRAMA DE CLASSES***
+
+<img width="2136" height="1112" alt="597881066-323f350a-a0ed-42f6-a41c-971a29f262fd" src="https://github.com/user-attachments/assets/7d53e63e-d929-4332-84a5-4081de59f889" />
+  
+
+
 - **Classe**
   - `Funcionario` → representa um colaborador, com nome e status ativo/inativo.
 
